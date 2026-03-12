@@ -1,7 +1,8 @@
 # V2V Communication and Active Collision Avoidance System
 
 ## 1. Need Statement
-Road accidents often occur due to delayed driver response and lack of communication between vehicles. A system is required that can detect obstacles in front of a vehicle and communicate warnings to nearby vehicles to prevent collisions. 
+
+Design a V2V (Vehicle-to-Vehicle) communication and active collision avoidance system which is aesthetically pleasing, ergonomically integrated, and capable of independent inter-vehicle communication. The system must not exceed a total volume of 1.5 cubic feet and must maintain a high degree of data accuracy to provide reliable positioning information to neighboring vehicles within a strict budget of ₹3,500. The system should be capable of continuous operation for 10–12 hours (matching standard vehicle duty cycles), alert the user through an audible beep upon detecting an incoming obstacle, and simultaneously broadcast alerts to nearby vehicles. Furthermore, the system must automatically initiate emergency braking if an obstacle is detected within a critical proximity threshold.
 
 The objective of this project is to design a compact prototype vehicle equipped with a Vehicle-to-Vehicle (V2V) communication system and an active collision avoidance mechanism. The system should detect nearby obstacles, alert the driver through an audible signal, communicate warnings to nearby vehicles, and automatically stop the vehicle if a critical distance is reached.
 
