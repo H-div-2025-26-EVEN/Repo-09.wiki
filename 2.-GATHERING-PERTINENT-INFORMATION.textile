@@ -1,0 +1,156 @@
+# 2. Gathering Pertinent Information
+
+## Pertinent Information Gathering Document
+
+## Gathering Pertinent Information
+Before starting the design process, it is important to collect relevant technical information related to the problem statement. Many beginner designers directly begin generating solutions without understanding existing technologies and system limitations. Gathering technical knowledge helps designers understand the working principles, available technologies, and possible improvements.
+
+For the **Vehicle-to-Vehicle (V2V) Communication and Active Collision Avoidance System**, information was collected from various engineering resources including research papers, electronics tutorials, Arduino documentation, and embedded systems forums. The collected information helped in identifying suitable sensors, wireless communication modules, microcontrollers, and system integration methods required to develop the prototype.
+
+---
+
+# 1. Information Sources Searched
+
+The following technical sources were used to gather information related to the project.
+
+- Arduino official documentation and project hub  
+- Technical tutorials on wireless communication systems  
+- Electronics engineering tutorials from ElectronicWings and EngineersGarage  
+- DIY project platforms such as Instructables  
+- Engineering forums including Arduino Forum and Adafruit Community  
+- Video demonstrations explaining RF modules, LiDAR sensors, and ultrasonic sensors  
+- Embedded systems tutorials for microcontroller-based vehicle safety systems  
+
+These sources helped in understanding **sensor technologies, wireless communication, microcontroller programming, and collision avoidance mechanisms used in intelligent vehicles.**
+
+---
+
+# 2. Existing Solutions to the Problem
+
+Several technologies are already used in modern transportation systems to enable communication between vehicles and improve safety.
+
+### Dedicated Short Range Communication (DSRC)
+DSRC is a wireless communication technology used in intelligent transportation systems for direct communication between vehicles and roadside infrastructure.
+
+### Cellular Vehicle-to-Everything (C-V2X)
+C-V2X uses cellular networks such as **4G and 5G** to enable communication between vehicles, pedestrians, and infrastructure.
+
+### RF Communication Modules
+Low-cost RF modules such as **nRF24L01** allow wireless communication between embedded devices and are widely used in prototype V2V communication systems.
+
+### Sensor-Based Collision Avoidance Systems
+Modern vehicles use sensors such as **LiDAR sensors, ultrasonic sensors, radar, and cameras** to detect obstacles and prevent collisions.
+
+---
+
+# 3. DIY Projects and Technical References
+
+Several engineering tutorials and DIY projects were studied to understand the implementation of wireless communication and sensor-based safety systems.
+
+- https://create.arduino.cc/projecthub
+- https://www.instructables.com
+- https://www.engineersgarage.com
+- https://www.electronicwings.com/arduino
+- https://forum.arduino.cc
+- https://forums.adafruit.com
+- https://howtomechatronics.com
+
+More than **15 engineering tutorials and technical articles** were reviewed to understand the working of sensors, microcontrollers, and wireless communication modules used in embedded systems.
+
+---
+
+# 4. Components and Sub-components Required
+
+Based on the gathered information, the following components are required to implement the **V2V communication and collision avoidance prototype system**.
+
+- **Arduino / ESP32 Microcontroller** – Processes sensor data and controls the system  
+- **nRF24L01 RF Module** – Enables wireless communication between vehicles  
+- **WiFi Module (ESP32)** – Alternative wireless communication method  
+- **LiDAR Sensor (VL53L0X / TF Mini)** – Accurate obstacle detection  
+- **Ultrasonic Sensor (HC-SR04)** – Short-range distance measurement  
+- **Motor Driver (L298N)** – Controls DC motors of the prototype vehicle  
+- **DC Motors and Wheels** – Provide movement to the vehicle  
+- **LED Indicator** – Visual warning system  
+- **Buzzer Module** – Audible warning alerts  
+- **Power Supply Module / Battery** – Provides electrical power  
+
+These components together enable **sensing, communication, processing, and warning mechanisms** required for the vehicle safety system.
+
+---
+
+# Table 1: Information Collected from Various Sources
+
+| Sl.No | Components Used | Working Principle Identified | Electronics | Mechanical | Links |
+| 1 | Arduino / ESP32 | Microcontroller processes sensor data and controls system operations | Yes | No | https://www.arduino.cc |
+| 2 | nRF24L01 RF Module | Wireless communication between embedded devices using 2.4 GHz RF signals | Yes | No | https://howtomechatronics.com |
+| 3 | LiDAR Sensor | Measures distance using laser time-of-flight principle | Yes | No | https://www.electronicwings.com |
+| 4 | Ultrasonic Sensor HC-SR04 | Measures distance using ultrasonic sound waves | Yes | No | https://www.electronicwings.com |
+| 5 | LED Indicator | Provides visual alert signals to the driver | Yes | No | https://create.arduino.cc |
+| 6 | Buzzer Module | Generates audible alerts when danger is detected | Yes | No | https://create.arduino.cc |
+
+---
+
+# 5. Direct Solutions Available for the Need Statement
+
+The following direct solutions can address the need statement of vehicle safety and communication.
+
+**Solution 1 – DSRC Communication**  
+Vehicles exchange real-time safety messages using dedicated short range communication.
+
+**Solution 2 – Cellular V2X Systems**  
+Vehicles communicate through cellular networks to share traffic and safety information.
+
+**Solution 3 – RF-Based Communication Systems**  
+Low-cost RF modules transmit safety signals between nearby vehicles.
+
+**Solution 4 – Sensor-Based Collision Avoidance Systems**  
+Sensors detect nearby vehicles and generate warning alerts to drivers.
+
+---
+
+# 6. Observations from Local Market and Surroundings
+
+| Sl.No | Observation | Description |
+| 1 | Parking sensor systems | Ultrasonic sensors detect nearby obstacles while parking |
+| 2 | GPS navigation systems | Provide real-time vehicle location information |
+| 3 | Smart vehicle dashboards | Display alerts and vehicle information |
+| 4 | Wireless IoT modules | Used in modern embedded communication systems |
+| 5 | Emergency vehicle sirens | Warn nearby drivers about emergency vehicles |
+
+These observations helped in understanding how safety systems are implemented in real vehicles.
+
+---
+
+# 7. Cost Estimation for Existing Solutions
+
+| Component | Estimated Cost (INR) |
+| Arduino / ESP32 | 600 |
+| nRF24L01 RF Module | 350 |
+| LiDAR Sensor | 800 |
+| Ultrasonic Sensor HC-SR04 | 120 |
+| Motor Driver L298N | 250 |
+| Buzzer + LED | 100 |
+| Miscellaneous Components | 600 |
+
+**Estimated Total Cost: 2800 – 3200 INR**
+
+---
+
+# References (IEEE Style)
+
+[1] Arduino, *Arduino Uno Guide*. https://www.arduino.cc  
+
+[2] Dejan Nedelkovski, *Arduino Wireless Communication using nRF24L01*.  
+https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/  
+
+[3] ElectronicWings, *LiDAR Sensor Interfacing with Arduino*.  
+https://www.electronicwings.com  
+
+[4] ElectronicWings, *Ultrasonic Sensor HC-SR04 Interfacing with Arduino*.  
+https://www.electronicwings.com  
+
+[5] Arduino Project Hub. https://create.arduino.cc/projecthub  
+
+[6] Arduino Forum. https://forum.arduino.cc  
+
+[7] Adafruit Community Forum. https://forums.adafruit.com
