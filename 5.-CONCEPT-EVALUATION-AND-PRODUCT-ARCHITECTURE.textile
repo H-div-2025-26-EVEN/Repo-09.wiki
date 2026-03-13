@@ -1,0 +1,291 @@
+<div class="analysis-container">
+    <style>
+        .pugh-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 20px 0;
+            font-size: 14px;
+            border: 1px solid #000;
+        }
+        .pugh-table th {
+            background-color: #f2f2f2;
+            border: 1px solid #000;
+            padding: 10px;
+            text-align: center;
+        }
+        .pugh-table td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+        .obj-col { text-align: left !important; font-weight: bold; background-color: #fff9e6; }
+        .weight-col { background-color: #fff9e6; }
+        .footer-row-pos { background-color: #d9ead3; font-weight: bold; }
+        .footer-row-neg { background-color: #f4cccc; font-weight: bold; }
+        .footer-row-total { background-color: #ead1dc; font-weight: bold; font-size: 16px; }
+    </style>
+
+    <table class="pugh-table">
+        <thead>
+            <tr>
+                <th>Design Objectives</th>
+                <th>Weights</th>
+                <th>Design 1</th>
+                <th>Design 2</th>
+                <th>Design 3</th>
+                <th>Design 4</th>
+                <th>Design 5</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="obj-col">Safety</td>
+                <td class="weight-col">9</td>
+                <td>-</td>
+                <td>+</td>
+                <td>-</td>
+                <td>Datum</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td class="obj-col">Ease of use</td>
+                <td class="weight-col">7</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>Datum</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td class="obj-col">Portability</td>
+                <td class="weight-col">5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>Datum</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td class="obj-col">use of standard parts</td>
+                <td class="weight-col">6</td>
+                <td>+</td>
+                <td>--</td>
+                <td>0</td>
+                <td>Datum</td>
+                <td>+</td>
+            </tr>
+            <tr>
+                <td class="obj-col">Cost</td>
+                <td class="weight-col">6</td>
+                <td>+</td>
+                <td>--</td>
+                <td>0</td>
+                <td>Datum</td>
+                <td>+</td>
+            </tr>
+            <tr class="footer-row-pos">
+                <td colspan="2">Score(+)</td>
+                <td>12</td>
+                <td>9</td>
+                <td>0</td>
+                <td>0</td>
+                <td>12</td>
+            </tr>
+            <tr class="footer-row-neg">
+                <td colspan="2">Score (-)</td>
+                <td>16</td>
+                <td>24</td>
+                <td>9</td>
+                <td>0</td>
+                <td>9</td>
+            </tr>
+            <tr class="footer-row-total">
+                <td colspan="2">Total</td>
+                <td>4</td>
+                <td>-15</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="justification-container">
+    <style>
+        .just-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: 'Arial', sans-serif;
+            margin: 20px 0;
+            font-size: 13px;
+            border: 1px solid #000;
+        }
+        .just-table th {
+            border: 1px solid #000;
+            padding: 12px;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+        .just-table td {
+            border: 1px solid #000;
+            padding: 10px;
+            vertical-align: top;
+        }
+        .design-num {
+            text-align: center;
+            font-weight: bold;
+            vertical-align: middle;
+            background-color: #fff;
+        }
+        .obj-name { font-weight: bold; }
+        .score-val { text-align: center; }
+    </style>
+
+    <table class="just-table">
+        <thead>
+            <tr>
+                <th style="width: 10%;">Design No.</th>
+                <th style="width: 15%;">Objective</th>
+                <th style="width: 10%;">Score Allocated</th>
+                <th>Justification for the Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="5" class="design-num">1</td>
+                <td class="obj-name">safety</td>
+                <td class="score-val">-9</td>
+                <td>Lacks the wider scanning field and V2V network awareness of the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">ease of use</td>
+                <td class="score-val">-7</td>
+                <td>Operates as a standalone unit without the collaborative networking features of the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">portability</td>
+                <td class="score-val">0</td>
+                <td>Similar standard 4-wheel chassis footprint as the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">use of particular parts</td>
+                <td class="score-val">6</td>
+                <td>Uses simple, standard, fixed sensors rather than complex servo scanning mechanisms.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">cost</td>
+                <td class="score-val">6</td>
+                <td>Cheaper to build due to basic, widely available generic components.</td>
+            </tr>
+
+            <tr>
+                <td rowspan="5" class="design-num">2</td>
+                <td class="obj-name">safety</td>
+                <td class="score-val">9</td>
+                <td>Superior obstacle detection and collision prevention using a specialized LIDAR sensor and emergency brake.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">ease of use</td>
+                <td class="score-val">0</td>
+                <td>RF remote control convenience balances out against the datum's V2V automation.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">portability</td>
+                <td class="score-val">0</td>
+                <td>Overall footprint and form factor are practically identical to the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">use of particular parts</td>
+                <td class="score-val">-12</td>
+                <td>Uses highly specialized, non-standard components (LIDAR, specialized brakes).</td>
+            </tr>
+            <tr>
+                <td class="obj-name">cost</td>
+                <td class="score-val">-12</td>
+                <td>LIDAR and dedicated braking hardware make it significantly more expensive than the datum.</td>
+            </tr>
+
+            <tr>
+                <td rowspan="5" class="design-num">3</td>
+                <td class="obj-name">safety</td>
+                <td class="score-val">-9</td>
+                <td>Uses fixed standard sensors, missing the dynamic scanning and V2V networking of the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">ease of use</td>
+                <td class="score-val">0</td>
+                <td>RF module functionality roughly equates to the V2V utility in terms of user operation.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">portability</td>
+                <td class="score-val">0</td>
+                <td>Flat 4-wheel chassis is highly comparable in size and weight to the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">use of particular parts</td>
+                <td class="score-val">0</td>
+                <td>Wheel encoders and speed controllers balance out the complexity of the datum's ESP32/servo.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">cost</td>
+                <td class="score-val">0</td>
+                <td>Added cost of encoders balances against the datum's servo and ESP32 networking module.</td>
+            </tr>
+
+            <tr>
+                <td rowspan="5" class="design-num">4</td>
+                <td class="obj-name">safety</td>
+                <td class="score-val">0</td>
+                <td>Baseline (Datum) - Features V2V communication and a sweeping ultrasonic sensor.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">ease of use</td>
+                <td class="score-val">0</td>
+                <td>Baseline (Datum) - V2V implies automated swarm coordination.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">portability</td>
+                <td class="score-val">0</td>
+                <td>Baseline (Datum) - Standard acrylic 4-wheel chassis.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">use of particular parts</td>
+                <td class="score-val">0</td>
+                <td>Baseline (Datum) - Uses ESP32 and an active servo motor mechanism.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">cost</td>
+                <td class="score-val">0</td>
+                <td>Baseline (Datum) - Moderate cost due to servo and networking microcontroller.</td>
+            </tr>
+
+            <tr>
+                <td rowspan="5" class="design-num">5</td>
+                <td class="obj-name">safety</td>
+                <td class="score-val">-9</td>
+                <td>Relies on basic IR/RF without the robust physical scanning sensor arrays of the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">ease of use</td>
+                <td class="score-val">0</td>
+                <td>Conceptual V2V capabilities match the functional V2V of the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">portability</td>
+                <td class="score-val">0</td>
+                <td>Schematic representation assumes standard vehicle dimensions comparable to the datum.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">use of particular parts</td>
+                <td class="score-val">6</td>
+                <td>Highly simplified hardware footprint (basic RF/IR) makes it easier to source than the datum's servo setup.</td>
+            </tr>
+            <tr>
+                <td class="obj-name">cost</td>
+                <td class="score-val">6</td>
+                <td>Cheaper to build due to highly simplified sensor requirements.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
