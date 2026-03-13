@@ -1,0 +1,67 @@
+<div class="team-info-wrapper">
+    <style>
+        .simple-team-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: sans-serif;
+            color: #000;
+            margin: 10px 0;
+        }
+
+        .simple-team-table th {
+            text-align: left;
+            padding: 10px;
+            border: 1px solid #000;
+            background-color: #f2f2f2; /* Light grey for header visibility */
+            font-weight: bold;
+        }
+
+        .simple-team-table td {
+            padding: 10px;
+            border: 1px solid #000;
+        }
+    </style>
+
+    <table class="simple-team-table">
+        <thead>
+            <tr>
+                <th>SL.NO</th>
+                <th>NAME</th>
+                <th>ROLL.NO</th>
+                <th>USN</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>SAMRUDH V A</td>
+                <td>865</td>
+                <td>01FE25BCI060</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>SUCHIT CHATTI</td>
+                <td>870</td>
+                <td>01FE25BCI065</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>SRUSHTI NAIKOJI</td>
+                <td>848</td>
+                <td>01FE25BCI031</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>LAVANYA</td>
+                <td>869</td>
+                <td>01FE25BCI064</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>SAKSHI</td>
+                <td>837</td>
+                <td>01FE25BCI056</td>
+            </tr>
+        </tbody>
+    </table>
+</div>``
