@@ -2,66 +2,79 @@
 
 ## 4.1 Establishing Functions
 
-Before generating design concepts, the functional requirements of the system were identified.  
-These functions describe the sequence of operations required for the Vehicle-to-Vehicle (V2V) communication and collision avoidance system to operate effectively.
+Before generating design concepts, the functional requirements of the system were identified. These functions describe the sequence of operations required for the Autonomous Turret Pod with Automatic Reloading System to operate effectively.
 
-The system must be able to sense nearby vehicles, measure the distance between vehicles, process the collected data, communicate the information wirelessly, and alert the driver when a potential collision is detected.
+The system must be able to detect targets, measure distance, rotate the turret, process sensor data, activate the firing mechanism, communicate with the reloading system, and continue operation automatically.
 
 ### Table 1: List of All Identified Functions
 
-| SL NO. | FUNCTIONS |
-| 1 | Sense nearby vehicle or obstacle |
-| 2 | Measure distance between vehicles using sensor |
-| 3 | Detect vehicle movement or lane change condition |
-| 4 | Send sensor data to microcontroller |
-| 5 | Process vehicle data using controller |
-| 6 | Check safety condition based on distance threshold |
-| 7 | Transmit vehicle status using RF/WiFi module |
-| 8 | Receive nearby vehicle data from wireless module |
-| 9 | Analyze potential collision risk |
-| 10 | Generate warning signal |
-| 11 | Activate LED or buzzer warning |
-| 12 | Indicate safe or unsafe driving condition |
+| SL NO. | FUNCTIONS                                       |
+| ------ | ----------------------------------------------- |
+| 1      | Sense nearby target or object                   |
+| 2      | Measure target distance using ultrasonic sensor |
+| 3      | Rotate turret between 0° and 180°               |
+| 4      | Send sensor data to ESP32                       |
+| 5      | Process target information                      |
+| 6      | Compare measured distance with threshold value  |
+| 7      | Stop turret when target is detected             |
+| 8      | Activate firing mechanism                       |
+| 9      | Launch missile                                  |
+| 10     | Generate reload request signal                  |
+| 11     | Communicate with reloading system               |
+| 12     | Resume scanning after firing                    |
+
+---
 
 ## Activity 2 – Function Tree
 
-The function tree represents the hierarchical breakdown of the main system function into smaller subfunctions required for the Vehicle-to-Vehicle (V2V) communication system.
+The function tree represents the hierarchical breakdown of the main system function into smaller sub-functions required for the Autonomous Turret Pod.
 
-Main Function: **V2V Communication System**
+### Main Function: Autonomous Turret Pod System
 
-| Main Function | Sub Function | Description |
-| Detect Vehicle Status | Sense motion | Detect movement of nearby vehicles |
-| Detect Vehicle Status | Detect distance | Measure distance between vehicles |
-| Detect Vehicle Status | Determine position | Identify vehicle position relative to others |
-| Process Vehicle Data | Convert to digital data | Convert sensor signals to digital form |
-| Transmit Information | Encode vehicle data | Prepare data for wireless transmission |
-| Transmit Information | Send data wirelessly | Use RF/WiFi module to send information |
-| Transmit Information | Broadcast warning signals | Send alerts to nearby vehicles |
-| Receive Information | Receive nearby vehicle data | Collect information from other vehicles |
-| Receive Information | Decode received data | Convert received signals into readable data |
-| Alert Drivers | Trigger warning indicator | Activate buzzer or LED warning |
-| Alert Drivers | Notify driver to slow or stop | Inform driver about potential collision |
+| Main Function      | Sub Function              | Description                                  |
+| ------------------ | ------------------------- | -------------------------------------------- |
+| Detect Target      | Sense object              | Detect nearby target using ultrasonic sensor |
+| Detect Target      | Measure distance          | Calculate distance to target                 |
+| Detect Target      | Determine target position | Identify target location during scanning     |
+| Process Data       | Convert sensor data       | Process ultrasonic sensor readings           |
+| Process Data       | Compare threshold value   | Check if target is within firing range       |
+| Control Turret     | Rotate turret             | Scan surroundings continuously               |
+| Control Turret     | Stop rotation             | Stop turret when target is detected          |
+| Launch Missile     | Activate firing servo     | Trigger missile launching mechanism          |
+| Launch Missile     | Launch projectile         | Fire missile using launching system          |
+| Communicate        | Generate reload signal    | Request reload operation                     |
+| Communicate        | Send signal               | Communicate with reloading system            |
+| Continue Operation | Resume scanning           | Restart scanning after firing                |
+
+---
 
 ## Activity 3 – Morphological Chart
 
-The morphological chart is used to explore different possible technical solutions for each subfunction of the V2V communication system.
+The morphological chart is used to explore different possible technical solutions for each sub-function of the Autonomous Turret Pod.
 
-| Serial No. | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 |
-| 1 | Detect nearby vehicle | Ultrasonic sensor | Radar sensor module | Digital camera module | LiDAR sensor |
-| 2 | Measure distance between vehicles | Ultrasonic ranging module | LiDAR measurement | IR sensor | Microcontroller estimation |
-| 3 | Monitor vehicle speed | Wheel encoder | Hall effect sensor | Speed sensor | GPS module |
-| 4 | Enable vehicle communication | RF module | Bluetooth module | WiFi module | DSRC module |
-| 5 | Provide driver alert | Piezo buzzer | LED indicator | Micro OLED display | Speaker |
-| 6 | Control vehicle speed | Speed controller | Electronic throttle | Brake caliper / disc | Adaptive cruise control |
+| Serial No. | Subfunction                | Means 1           | Means 2           | Means 3           | Means 4           |
+| ---------- | -------------------------- | ----------------- | ----------------- | ----------------- | ----------------- |
+| 1          | Detect target              | Ultrasonic Sensor | IR Sensor         | LiDAR Sensor      | Camera Module     |
+| 2          | Measure distance           | HC-SR04           | LiDAR             | IR Ranging Sensor | Camera Estimation |
+| 3          | Process data               | ESP32             | Arduino Uno       | Raspberry Pi Pico | STM32             |
+| 4          | Rotate turret              | Servo Motor       | Stepper Motor     | DC Gear Motor     | BLDC Motor        |
+| 5          | Launch missile             | Firing Servo      | Solenoid Actuator | Spring Mechanism  | Pneumatic System  |
+| 6          | Communicate reload request | GPIO Signal       | Wi-Fi             | Bluetooth         | ESP-NOW           |
+| 7          | Power supply               | Adapter           | Battery Pack      | Power Bank        | SMPS              |
+
+---
 
 ## 4.2 Functional Clustering
 
-| Functional Cluster | Functions Included | Description |
-| Vehicle Detection | Sense nearby vehicle, Measure distance between vehicles, Detect vehicle presence | Sensors such as LiDAR or ultrasonic sensors detect nearby vehicles and measure the distance between them. |
-| Data Processing | Receive sensor data, Analyze vehicle position, Determine collision risk, Generate safety decision | The microcontroller processes sensor data and evaluates whether there is a potential collision risk. |
-| Vehicle Communication | Establish V2V connection, Transmit vehicle data, Receive nearby vehicle data | RF or Wi-Fi modules enable communication between vehicles to share safety information. |
-| Driver Indications | Generate warning signal, Activate LED alert, Activate buzzer alert, Display safe/unsafe status | Provides alerts to the driver through visual and audible indicators when a danger is detected. |
-| System Structure | Hold electronic components, Protect circuits, Provide mounting structure | Ensures proper mounting and protection of electronic components in the prototype vehicle. |
+| Functional Cluster   | Functions Included                                                    | Description                                                                |
+| -------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Target Detection     | Sense target, Measure distance, Determine target position             | Ultrasonic sensor detects nearby objects and measures distance.            |
+| Data Processing      | Receive sensor data, Analyze target position, Compare threshold value | ESP32 processes sensor data and decides whether to fire.                   |
+| Turret Control       | Rotate turret, Stop turret, Resume scanning                           | Servo motor controls turret movement and scanning operation.               |
+| Launching System     | Activate firing servo, Launch missile                                 | Launching mechanism fires the missile when target is detected.             |
+| Communication System | Generate reload signal, Send reload request                           | Communicates with the reloading system after firing.                       |
+| System Structure     | Mount sensors, Hold launcher components, Protect electronics          | Provides mechanical support and structural stability to the turret system. |
+
 
 
 CONCEPT 1:
