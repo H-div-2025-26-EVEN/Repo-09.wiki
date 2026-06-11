@@ -1,12 +1,84 @@
-## Sustainability Calculations
+# 8. Sustainability Calculations
 
-| Consumables               | Quantity | Material   | Manufacturing Method   | Weight (kg) | Estimated Volume (m³) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material |
-| Turret Base               | 1        | PLA        | 3D Printing            | 0.20        | 0.00015               | 54                           | 10.8                       | 20%                                     | Recycled PLA       |
-| Missile Holder            | 1        | PLA        | 3D Printing            | 0.10        | 0.00008               | 54                           | 5.4                        | 20%                                     | Recycled PLA       |
-| Sensor Mount              | 1        | PLA        | 3D Printing            | 0.05        | 0.00004               | 54                           | 2.7                        | 20%                                     | Recycled PLA       |
-| Acrylic Support Structure | 1        | Acrylic    | Fabrication            | 0.40        | 0.00030               | 35                           | 14.0                       | 30%                                     | Recycled Plastic   |
-| Servo Mounts              | 2        | PLA        | 3D Printing            | 0.08        | 0.00006               | 54                           | 4.32                       | 20%                                     | Recycled PLA       |
-| Nuts, Bolts & Fasteners   | 20       | Steel      | Standard Manufacturing | 0.15        | 0.00002               | 25                           | 3.75                       | 10%                                     | Stainless Steel    |
-| Wiring & Connectors       | Multiple | Copper/PVC | Standard Manufacturing | 0.10        | 0.00001               | 70                           | 7.0                        | 5%                                      | Optimized Wiring   |
+## Material and Energy Analysis
+
+### Table: Embodied Energy Calculations
+
+| Consumables               | Quantity | Material   | Manufacturing Method   | Weight (kg) | Estimated Volume (m³) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material      |
+| Turret Base               | 1        | PLA        | 3D Printing            | 0.20        | 0.00015               | 54                           | 10.80                      | 20%                                     | Recycled PLA            |
+| Missile Holder            | 1        | PLA        | 3D Printing            | 0.10        | 0.00008               | 54                           | 5.40                       | 20%                                     | Recycled PLA            |
+| Sensor Mount              | 1        | PLA        | 3D Printing            | 0.05        | 0.00004               | 54                           | 2.70                       | 20%                                     | Recycled PLA            |
+| Acrylic Support Structure | 1        | Acrylic    | Fabrication            | 0.40        | 0.00030               | 35                           | 14.00                      | 30%                                     | Recycled Plastic Sheet  |
+| Servo Mounts              | 2        | PLA        | 3D Printing            | 0.08        | 0.00006               | 54                           | 4.32                       | 20%                                     | Recycled PLA            |
+| Nuts and Bolts            | 20       | Steel      | Standard Manufacturing | 0.15        | 0.00002               | 25                           | 3.75                       | 10%                                     | Stainless Steel         |
+| Wiring and Connectors     | Multiple | Copper/PVC | Standard Manufacturing | 0.10        | 0.00001               | 70                           | 7.00                       | 5%                                      | Optimized Wiring Layout |
 
 | **Total** | | | | **1.08 kg** | | | **47.97 MJ** | **Approx. 22%** | |
+
+---
+
+## Justification for the Materials Used
+
+### PLA (3D Printed Components)
+
+The turret base, missile holder, sensor mount, and servo mounts are manufactured using PLA through 3D printing technology.
+
+Advantages:
+
+* Lightweight and suitable for prototype development.
+* Produces minimal material waste during manufacturing.
+* Easy to modify and reproduce.
+* Derived from renewable resources such as corn starch.
+* Lower environmental impact compared to petroleum-based plastics.
+* Supports rapid prototyping and design flexibility.
+
+### Acrylic Support Structure
+
+The launcher support structure is fabricated using acrylic sheets.
+
+Advantages:
+
+* Lightweight and durable.
+* Easy to cut and assemble.
+* Provides adequate structural strength.
+* Cost-effective and readily available.
+* Can be reused for future modifications.
+
+### Steel Fasteners
+
+Nuts and bolts provide secure assembly of components.
+
+Advantages:
+
+* High mechanical strength.
+* Reusable and durable.
+* Easy maintenance and replacement.
+
+### ESP32, Sensors and Servo Motors
+
+The ESP32 controller, ultrasonic sensor, and servo motors are low-power electronic devices.
+
+Advantages:
+
+* Energy efficient operation.
+* Reliable performance.
+* Low maintenance requirements.
+* Suitable for continuous operation.
+
+---
+
+## Sustainability Improvements
+
+The environmental impact of the project can be reduced further by:
+
+* Using recycled PLA filament for all 3D printed components.
+* Replacing acrylic sheets with recycled plastic sheets.
+* Optimizing structural design to reduce material consumption.
+* Using rechargeable power systems.
+* Reusing mechanical components in future prototypes.
+
+---
+
+## Sustainability Conclusion
+
+The Autonomous Turret Pod utilizes lightweight materials, reusable structural components, and energy-efficient electronic devices. The use of PLA-based 3D printed parts significantly reduces manufacturing waste and supports sustainable prototyping practices. By replacing conventional materials with recycled alternatives, the overall embodied energy can be reduced by approximately **22%**, making the design more environmentally sustainable while maintaining functionality and performance.
