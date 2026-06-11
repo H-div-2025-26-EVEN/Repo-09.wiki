@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>8. Sustainability Calculations</h1><h2>Material and Energy Analysis</h2><h3>Table: Materials Used and Sustainability Analysis</h3>
 Component | Quantity | Material Used | Manufacturing Method | Alternate Material | Estimated Energy Reduction
--- | -- | -- | -- | -- | --
 Turret Base | 1 | PLA | 3D Printing | Recycled PLA | 20%
 Missile Holder | 1 | PLA | 3D Printing | Recycled PLA | 20%
 Sensor Mount | 1 | PLA | 3D Printing | Recycled PLA | 20%
