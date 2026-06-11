@@ -1,7 +1,6 @@
 ## Sustainability Calculations
 
 | Consumables               | Quantity | Material   | Manufacturing Method   | Weight (kg) | Estimated Volume (m³) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material |
-| ------------------------- | -------- | ---------- | ---------------------- | ----------- | --------------------- | ---------------------------- | -------------------------- | --------------------------------------- | ------------------ |
 | Turret Base               | 1        | PLA        | 3D Printing            | 0.20        | 0.00015               | 54                           | 10.8                       | 20%                                     | Recycled PLA       |
 | Missile Holder            | 1        | PLA        | 3D Printing            | 0.10        | 0.00008               | 54                           | 5.4                        | 20%                                     | Recycled PLA       |
 | Sensor Mount              | 1        | PLA        | 3D Printing            | 0.05        | 0.00004               | 54                           | 2.7                        | 20%                                     | Recycled PLA       |
