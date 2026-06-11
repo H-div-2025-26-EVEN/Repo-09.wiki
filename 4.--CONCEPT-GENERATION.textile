@@ -9,7 +9,6 @@ The system must be able to detect targets, measure distance, rotate the turret, 
 ### Table 1: List of All Identified Functions
 
 | SL NO. | FUNCTIONS                                       |
-| ------ | ----------------------------------------------- |
 | 1      | Sense nearby target or object                   |
 | 2      | Measure target distance using ultrasonic sensor |
 | 3      | Rotate turret between 0° and 180°               |
@@ -32,7 +31,6 @@ The function tree represents the hierarchical breakdown of the main system funct
 ### Main Function: Autonomous Turret Pod System
 
 | Main Function      | Sub Function              | Description                                  |
-| ------------------ | ------------------------- | -------------------------------------------- |
 | Detect Target      | Sense object              | Detect nearby target using ultrasonic sensor |
 | Detect Target      | Measure distance          | Calculate distance to target                 |
 | Detect Target      | Determine target position | Identify target location during scanning     |
@@ -53,7 +51,6 @@ The function tree represents the hierarchical breakdown of the main system funct
 The morphological chart is used to explore different possible technical solutions for each sub-function of the Autonomous Turret Pod.
 
 | Serial No. | Subfunction                | Means 1           | Means 2           | Means 3           | Means 4           |
-| ---------- | -------------------------- | ----------------- | ----------------- | ----------------- | ----------------- |
 | 1          | Detect target              | Ultrasonic Sensor | IR Sensor         | LiDAR Sensor      | Camera Module     |
 | 2          | Measure distance           | HC-SR04           | LiDAR             | IR Ranging Sensor | Camera Estimation |
 | 3          | Process data               | ESP32             | Arduino Uno       | Raspberry Pi Pico | STM32             |
@@ -67,7 +64,6 @@ The morphological chart is used to explore different possible technical solution
 ## 4.2 Functional Clustering
 
 | Functional Cluster   | Functions Included                                                    | Description                                                                |
-| -------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | Target Detection     | Sense target, Measure distance, Determine target position             | Ultrasonic sensor detects nearby objects and measures distance.            |
 | Data Processing      | Receive sensor data, Analyze target position, Compare threshold value | ESP32 processes sensor data and decides whether to fire.                   |
 | Turret Control       | Rotate turret, Stop turret, Resume scanning                           | Servo motor controls turret movement and scanning operation.               |
