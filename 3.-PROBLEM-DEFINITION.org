@@ -1,104 +1,95 @@
-# V2V Communication and Active Collision Avoidance System
+# 1. Need Statement
 
-## 1. Need Statement
+Design an Autonomous Turret Pod with Automatic Reloading System that is compact, aesthetically pleasing, and capable of automatically detecting targets, launching missiles, and communicating with a reloading mechanism. The system must not exceed a total volume of 1.5 cubic feet and should operate within a budget of ₹3500. The turret should continuously scan its surroundings, accurately detect nearby targets using sensors, stop at the detected target position, and activate the launching mechanism automatically. The system should also generate a reload signal after firing and support continuous operation for 10–12 hours.
 
-Design a V2V (Vehicle-to-Vehicle) communication and active collision avoidance system which is aesthetically pleasing, ergonomically integrated, and capable of independent inter-vehicle communication. The system must not exceed a total volume of 1.5 cubic feet and must maintain a high degree of data accuracy to provide reliable positioning information to neighboring vehicles within a strict budget of ₹3,500. The system should be capable of continuous operation for 10–12 hours (matching standard vehicle duty cycles), alert the user through an audible beep upon detecting an incoming obstacle, and simultaneously broadcast alerts to nearby vehicles. Furthermore, the system must automatically initiate emergency braking if an obstacle is detected within a critical proximity threshold.
+The objective of this project is to design a compact autonomous turret prototype capable of target detection, automatic missile launching, and communication with a robotic reloading system using an ESP32-based embedded control system.
 
-The objective of this project is to design a compact prototype vehicle equipped with a Vehicle-to-Vehicle (V2V) communication system and an active collision avoidance mechanism. The system should detect nearby obstacles, alert the driver through an audible signal, communicate warnings to nearby vehicles, and automatically stop the vehicle if a critical distance is reached.
+---
 
-------------------------------------------------------------
+# 1.1 Question and Answer
 
-## 1.1 Question and Answer
+## Table 1: Questions and Answers
 
-Table 1: Questions and Answers
+| Sl.No | Questions                                                        | Answer                                  | Objective / Function / Constraint |
+| ----- | ---------------------------------------------------------------- | --------------------------------------- | --------------------------------- |
+| 1     | Should the turret operate automatically or manually?             | The turret should operate automatically | Objective                         |
+| 2     | Should the system be fixed or portable?                          | The system should be portable           | Objective                         |
+| 3     | What should be the maximum weight of the system?                 | Less than 3 kg                          | Constraint                        |
+| 4     | What should be the maximum size of the system?                   | Maximum volume: 1.5 cubic feet          | Constraint                        |
+| 5     | What type of sensor should be used?                              | Ultrasonic Sensor (HC-SR04)             | Function                          |
+| 6     | Should the turret rotate automatically?                          | Yes                                     | Function                          |
+| 7     | Should the system launch automatically after detecting a target? | Yes                                     | Function                          |
+| 8     | Should the system communicate with the reloading mechanism?      | Yes                                     | Function                          |
+| 9     | What should be the project budget?                               | Within ₹3500                            | Constraint                        |
 
-| Sl.No | Questions | Answer | Objective / Function / Constraint |
-|------|-----------|--------|-----------------------------------|
-| 1 | Should the system be automatic or manual? | The system should be automatic | Objective |
-| 2 | Should the system be fixed or portable? | The system should be portable and integrated with the prototype car | Objective |
-| 3 | What should be the maximum weight of the system? | Less than 2 kg | Constraint |
-| 4 | What should be the maximum size of the system? | Maximum volume: 1.5 cubic feet | Constraint |
-| 5 | What type of sensors should be used? | Ultrasonic sensor or LiDAR sensor | Function |
-| 6 | Should the system communicate with other vehicles? | Yes, through RF or Wi-Fi communication | Function |
-| 7 | Should the system alert the driver? | Yes, using buzzer or LED indicator | Function |
-| 8 | What other features are expected? | Automatic emergency braking and obstacle detection | Function |
-| 9 | What should be the project budget? | Within ₹3500 | Constraint |
+---
 
-------------------------------------------------------------
+# 1.2 Basic Survey and Requirements
 
-## 1.2 Basic Survey and Requirements
+## Table 2: Observation from Literature Survey
 
-Table 2: Observation from Literature Survey
+| Sl.No | Observation from Surveys              | Requirements                                           |
+| ----- | ------------------------------------- | ------------------------------------------------------ |
+| 1     | Automated systems reduce human effort | System should operate automatically                    |
+| 2     | Sensors improve detection accuracy    | System should detect targets reliably                  |
+| 3     | Servo motors provide precise movement | System should use servo-based turret rotation          |
+| 4     | Automation improves response speed    | System should react immediately after target detection |
+| 5     | Compact systems are easier to deploy  | System should be lightweight and portable              |
 
-| Sl.No | Observation from Surveys | Requirements |
-|------|--------------------------|--------------|
-| 1 | Many accidents occur due to delayed driver reaction | System should detect obstacles early |
-| 2 | Communication between vehicles improves road safety | System should support V2V communication |
-| 3 | Existing systems are expensive | Prototype should be low cost |
-| 4 | Real-time alerts are important | System should provide immediate warning |
-| 5 | Compact systems are easier to integrate in vehicles | System should be lightweight and portable |
+---
 
-------------------------------------------------------------
+# 1.3 Identifying Client's Objectives
 
-## 1.3 Identifying Client's Objectives
+## Table 3: Objectives Identified
 
-Step 1: Prepare a list of design objectives
+| Sl.No | Objectives                                                  |
+| ----- | ----------------------------------------------------------- |
+| 01    | The system should automatically detect targets.             |
+| 02    | The turret should rotate continuously for scanning.         |
+| 03    | The system should automatically launch missiles.            |
+| 04    | The system should communicate with the reloading mechanism. |
+| 05    | The system should be compact and user-friendly.             |
 
-Table 3: Objectives Identified
+### Problem Definition Version 1.1
 
-| Sl.No | Objectives |
-|------|------------|
-| 01 | The system should automatically detect obstacles. |
-| 02 | The system should support Vehicle-to-Vehicle communication. |
-| 03 | The system should be portable and compact. |
-| 04 | The system should be user-friendly. |
-| 05 | The system should provide audible and visual alerts. |
+Design an Autonomous Turret Pod capable of detecting targets, rotating automatically, launching missiles, and communicating with a reloading mechanism while remaining compact and easy to operate.
 
-Problem Definition Version 1.1
+---
 
-Design a Vehicle-to-Vehicle communication and collision avoidance system that can detect obstacles, alert the driver, and communicate warnings to nearby vehicles while being portable and user-friendly.
+# 1.4 Identify Constraints
 
-------------------------------------------------------------
+## Table 4: Identified Constraints
 
-## 1.4 Identify Constraints
+| Sl.No | Constraints                                            |
+| ----- | ------------------------------------------------------ |
+| 01    | System weight should be less than 3 kg                 |
+| 02    | Total volume should not exceed 1.5 cubic feet          |
+| 03    | The system must detect targets accurately              |
+| 04    | The turret must rotate smoothly                        |
+| 05    | The system should operate continuously for 10–12 hours |
+| 06    | The project budget should not exceed ₹3500             |
+| 07    | The launching mechanism should operate safely          |
 
-Step 1: Prepare a list of design constraints
+### Problem Definition Version 1.2
 
-Table 4: Identified Constraints
+Design an Autonomous Turret Pod capable of detecting targets, rotating automatically, launching missiles, and communicating with a reloading mechanism. The system must not exceed 1.5 cubic feet in volume, operate within a ₹3500 budget, and function continuously for 10–12 hours.
 
-| Sl.No | Constraints |
-|------|-------------|
-| 01 | System weight should be less than 2 kg |
-| 02 | Total system volume should not exceed 1.5 cubic feet |
-| 03 | The system must detect obstacles accurately |
-| 04 | The system should support wireless communication |
-| 05 | The prototype should run continuously for 10-12 hours |
-| 06 | The system should operate within a budget of ₹3500 |
-| 07 | The system should automatically stop the vehicle if an obstacle is too close |
+---
 
-Problem Definition Version 1.2
+# 1.5 Establish Functions
 
-Design a Vehicle-to-Vehicle communication and active collision avoidance system that can detect obstacles, communicate warnings to nearby vehicles, and automatically stop the vehicle when necessary. The system must not exceed 1.5 cubic feet in volume, must operate within a ₹3500 budget, and should function continuously for 10-12 hours.
+## Table 5: Identified Functions
 
-------------------------------------------------------------
+| Sl.No | Functions                              |
+| ----- | -------------------------------------- |
+| 01    | Detect targets using ultrasonic sensor |
+| 02    | Measure target distance                |
+| 03    | Rotate turret between 0° and 180°      |
+| 04    | Stop turret when target is detected    |
+| 05    | Activate missile launching mechanism   |
+| 06    | Generate reload signal after firing    |
+| 07    | Resume scanning after operation        |
 
-## 1.5 Establish Functions
+### Problem Definition Version 1.3
 
-Step 1: Prepare a list of design functions
-
-Table 5: Identified Functions
-
-| Sl.No | Functions |
-|------|-----------|
-| 01 | Detect obstacles in front of the vehicle |
-| 02 | Measure the distance between vehicles |
-| 03 | Send warning signals to nearby vehicles |
-| 04 | Alert the driver using buzzer or LED |
-| 05 | Automatically stop the vehicle when obstacle distance is critical |
-| 06 | Ensure reliable communication between vehicles |
-
-------------------------------------------------------------
-
-Problem Definition Version 1.3
-
-Design a Vehicle-to-Vehicle communication and active collision avoidance system capable of detecting obstacles, warning the driver, and broadcasting alerts to nearby vehicles. The system should be compact, portable, and user-friendly, must not exceed a volume of 1.5 cubic feet, and must operate within a ₹3500 budget. The system should run continuously for 10-12 hours, provide audible and visual alerts, and automatically activate emergency braking when an obstacle is detected within a critical distance.
+Design an Autonomous Turret Pod with Automatic Reloading Communication capable of detecting targets, measuring distance, rotating automatically, launching missiles, and generating reload signals. The system should be compact, portable, and user-friendly, must not exceed a volume of 1.5 cubic feet, and should operate within a budget of ₹3500. The system should continuously scan its surroundings, automatically engage targets, and support long-duration operation.
