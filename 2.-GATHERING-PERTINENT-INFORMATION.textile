@@ -1,14 +1,18 @@
 # 2. Gathering Pertinent Information
 
-## Overview
+## Pertinent Information Gathering Document
 
-Before designing the Autonomous Turret Pod, technical information was collected regarding target detection, servo motor control, embedded systems, launching mechanisms, and communication systems. This helped in selecting suitable components and understanding their working principles.
+### Gathering Pertinent Information
+
+Before starting the design process, it is important to collect relevant technical information related to the problem statement. Understanding existing technologies, sensors, controllers, and launching mechanisms helps in developing an efficient and reliable prototype.
+
+For the Autonomous Turret Pod with Automatic Reloading System, information was collected from various engineering resources including Arduino documentation, ESP32 tutorials, electronics websites, embedded systems forums, and project repositories. The collected information helped in selecting suitable sensors, actuators, controllers, and communication methods required for the prototype.
 
 ---
 
-## Information Sources
+## 1. Information Sources Searched
 
-The following resources were used:
+The following technical sources were used:
 
 - Arduino Official Documentation
 - ESP32 Documentation
@@ -16,108 +20,147 @@ The following resources were used:
 - Random Nerd Tutorials
 - How To Mechatronics
 - Arduino Forum
-- Adafruit Community
+- Adafruit Community Forum
 - Instructables
 - YouTube Technical Tutorials
 
-These sources provided information about ultrasonic sensors, servo motors, ESP32 programming, and automation systems.
+These sources helped in understanding ultrasonic sensors, servo motors, ESP32 programming, automation systems, and launching mechanisms.
 
 ---
 
-## Existing Technologies Studied
+## 2. Existing Solutions to the Problem
+
+Several automated systems are already used for target detection and surveillance.
 
 ### Automated Turret Systems
 Automated turrets use sensors and controllers to detect targets and perform actions automatically.
 
-### Ultrasonic-Based Object Detection
-Ultrasonic sensors measure distance using sound waves and are commonly used for obstacle detection.
-
-### Servo Motor Control Systems
-Servo motors provide precise angular movement and are widely used in robotic and automation projects.
+### Sensor-Based Object Detection Systems
+Ultrasonic sensors, cameras, and LiDAR sensors are used for obstacle and target detection.
 
 ### Robotic Pick-and-Place Systems
-Industrial robots use sensors and actuators to automatically pick and place objects.
+Industrial robotic systems automatically pick and place objects using sensors and actuators.
+
+### Autonomous Surveillance Systems
+Modern surveillance systems continuously monitor surroundings and react automatically to detected targets.
 
 ---
 
-## Components Required
+## 3. DIY Projects and Technical References
 
-| Component | Purpose |
-|-----------|---------|
-| ESP32 | Main controller |
-| HC-SR04 Ultrasonic Sensor | Target detection |
-| MG996R Servo Motor | Turret rotation |
-| Servo Motor | Missile firing mechanism |
-| 2 × 1000 RPM DC Motors | Launching mechanism |
-| External Power Adapter | Power supply |
-| Mechanical Frame | Supports turret structure |
-| Communication Interface | Sends reload signal |
+Several engineering projects and tutorials were studied to understand turret rotation, object detection, communication systems, and servo control.
 
----
+- https://www.arduino.cc
+- https://www.instructables.com
+- https://www.electronicwings.com
+- https://randomnerdtutorials.com
+- https://howtomechatronics.com
+- https://forum.arduino.cc
+- https://forums.adafruit.com
 
-## Working Principles Identified
-
-| Component | Working Principle |
-|-----------|------------------|
-| ESP32 | Processes sensor data and controls system |
-| HC-SR04 | Measures distance using ultrasonic waves |
-| Servo Motor | Provides controlled angular movement |
-| DC Motor | Produces high-speed rotational motion |
-| Power Adapter | Supplies electrical energy |
+More than 15 technical articles and tutorials were reviewed to understand ESP32 programming, ultrasonic sensors, and automation systems.
 
 ---
 
-## Direct Solutions Available
+## 4. Components and Sub-components Required
 
-1. Manual turret system
-2. Sensor-based automatic turret
-3. Camera-based target tracking system
-4. Autonomous turret with automatic reloading
+Based on the collected information, the following components are required:
 
-The sensor-based autonomous turret was selected due to its simplicity, low cost, and ease of implementation.
+- ESP32 Development Board
+- HC-SR04 Ultrasonic Sensor
+- MG996R Servo Motor
+- Firing Servo Motor
+- Two 1000 RPM DC Motors
+- External Power Adapter
+- Missile Launcher Structure
+- Communication Interface
+- Connecting Wires and Mounting Components
 
----
-
-## Market Observations
-
-- Automatic doors use sensors for object detection.
-- Security systems use continuous monitoring.
-- Industrial robots perform automatic pick-and-place operations.
-- Automation systems combine sensors and actuators for decision-making.
-
-These observations inspired the design of the autonomous turret system.
+These components together enable sensing, processing, turret movement, launching, and communication.
 
 ---
 
-## Estimated Cost
+## Table 1: Information Collected from Various Sources
 
-| Component | Cost (INR) |
-|-----------|------------|
-| ESP32 | 600 |
-| HC-SR04 | 120 |
-| MG996R Servo | 350 |
-| Firing Servo | 150 |
+| Sl.No | Components Used | Working Principle Identified | Electronics | Mechanical | Links |
+|-------|----------------|-----------------------------|------------|------------|-------|
+| 1 | ESP32 Development Board | Processes ultrasonic sensor data and controls turret operation | Yes | No | https://www.espressif.com |
+| 2 | HC-SR04 Ultrasonic Sensor | Detects targets by measuring distance using ultrasonic waves | Yes | No | https://www.electronicwings.com |
+| 3 | MG996R Servo Motor | Rotates the turret from 0° to 180° for target scanning | Yes | Yes | https://www.arduino.cc |
+| 4 | Servo Motor (Firing Mechanism) | Activates the missile launching mechanism | Yes | Yes | https://www.arduino.cc |
+| 5 | 1000 RPM DC Motors | Provides high-speed rotational force for missile launching | Yes | Yes | https://howtomechatronics.com |
+| 6 | External Power Adapter | Supplies electrical power to motors and electronic components | Yes | No | https://www.electronicwings.com |
+| 7 | Communication Interface | Sends reload request signal to robotic reloading system | Yes | No | https://randomnerdtutorials.com |
+
+---
+
+## 5. Direct Solutions Available for the Need Statement
+
+### Solution 1 – Manual Turret System
+The turret is manually rotated and operated by the user.
+
+### Solution 2 – Sensor-Based Automated Turret
+The turret automatically scans and detects nearby targets using sensors.
+
+### Solution 3 – Camera-Based Target Tracking System
+Computer vision algorithms identify and track targets automatically.
+
+### Solution 4 – Autonomous Turret with Automatic Reloading
+Combines target detection, automatic firing, communication, and reloading operations.
+
+---
+
+## 6. Observations from Local Market and Surroundings
+
+| Sl.No | Observation | Description |
+|-------|------------|-------------|
+| 1 | Automatic Doors | Sensors detect nearby objects and respond automatically |
+| 2 | Security Surveillance Systems | Continuously monitor surroundings using sensors |
+| 3 | Robotic Arms | Perform automatic pick-and-place operations |
+| 4 | Motorized Launch Systems | Use motors to generate launching force |
+| 5 | Smart Automation Systems | Integrate sensors and actuators for autonomous operation |
+
+These observations helped in understanding automation, sensing, and motion control systems.
+
+---
+
+## 7. Cost Estimation for Existing Solution
+
+| Component | Estimated Cost (INR) |
+|-----------|---------------------|
+| ESP32 Development Board | 600 |
+| HC-SR04 Ultrasonic Sensor | 120 |
+| MG996R Servo Motor | 350 |
+| Firing Servo Motor | 150 |
 | Two 1000 RPM DC Motors | 500 |
-| Adapter | 300 |
+| External Adapter | 300 |
 | Mechanical Structure | 700 |
 | Miscellaneous Components | 500 |
 
-**Estimated Total Cost:** ₹3000 – ₹3500
+### Estimated Total Cost
+
+**₹3000 – ₹3500**
 
 ---
 
-## References
+## References (IEEE Style)
 
-1. https://www.arduino.cc  
-2. https://www.espressif.com  
-3. https://www.electronicwings.com  
-4. https://randomnerdtutorials.com  
-5. https://howtomechatronics.com  
-6. https://forum.arduino.cc  
-7. https://forums.adafruit.com
+1. Arduino Documentation. https://www.arduino.cc
+
+2. Espressif Systems, ESP32 Documentation. https://www.espressif.com
+
+3. ElectronicWings, HC-SR04 Interfacing Tutorial. https://www.electronicwings.com
+
+4. Random Nerd Tutorials, ESP32 Projects. https://randomnerdtutorials.com
+
+5. How To Mechatronics, Servo Motor Control Tutorials. https://howtomechatronics.com
+
+6. Arduino Forum. https://forum.arduino.cc
+
+7. Adafruit Community Forum. https://forums.adafruit.com
 
 ---
 
 ## Conclusion
 
-The information gathered helped in selecting suitable sensors, actuators, and controllers for the Autonomous Turret Pod. The study provided a clear understanding of target detection, turret movement, missile launching, and communication mechanisms required for successful implementation.
+The information gathered helped in selecting suitable sensors, actuators, controllers, and communication methods for the Autonomous Turret Pod. The study provided a clear understanding of target detection, turret movement, missile launching, and automatic system operation required for successful implementation.
