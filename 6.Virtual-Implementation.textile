@@ -1,1 +1,180 @@
-..
+# 6. Virtual Implementation
+
+## 6.1 2D Sketches of All Parts
+
+### Turret Base
+
+
+### Missile Holder
+
+
+### Ultrasonic Sensor Mount
+
+
+### Launcher Support Plate
+https://drive.google.com/file/d/14_79nB9HG9j78AbVPuZE5p50GocPbxm0/view?usp=drive_link
+
+### Left Side Support
+
+
+
+### Rotating Platform
+
+https://drive.google.com/file/d/1AShCk1xhfA13D75RvmZvM4hAg24ntmsA/view?usp=drive_link
+
+### Pully
+
+
+
+
+---
+
+## 6.2 3D Modelling
+
+### 6.2.1 3D Parts
+
+#### Turret Base
+
+#### Missile Holder
+
+#### Ultrasonic Sensor Mount
+
+#### Main Servo Mount
+
+#### Firing Servo Mount
+
+#### Motor Mount
+
+#### Launcher Support Structure
+
+#### ESP32 Holder
+
+#### Rotating Platform
+
+#### Side Supports
+
+---
+
+### 6.2.2 3D Assemblies
+
+#### Turret Rotation Assembly
+
+#### Launcher Mechanism Assembly
+
+#### Sensor Mount Assembly
+
+#### Complete Turret Assembly
+
+#### Final 3D Model
+
+---
+
+## 6.3 Circuit Diagram
+
+### Components Used
+
+* ESP32 Development Board
+* HC-SR04 Ultrasonic Sensor
+* MG996R Servo Motor
+* Firing Servo Motor
+* Two 1000 RPM DC Motors
+* External 5V Adapter
+
+### Connections
+
+| Component     | Connection    |
+| ------------- | ------------- |
+| HC-SR04 Trig  | ESP32 GPIO 5  |
+| HC-SR04 Echo  | ESP32 GPIO 18 |
+| Main Servo    | ESP32 GPIO 13 |
+| Firing Servo  | ESP32 GPIO 14 |
+| Reload Signal | ESP32 GPIO 25 |
+| Power Supply  | 5V Adapter    |
+
+---
+
+## 6.4 Flow Chart
+
+Start
+
+↓
+
+Initialize ESP32
+
+↓
+
+Rotate Turret (0°–180°)
+
+↓
+
+Measure Distance Using Ultrasonic Sensor
+
+↓
+
+Target Detected?
+
+→ No → Continue Scanning
+
+→ Yes
+
+↓
+
+Stop Turret
+
+↓
+
+Activate Firing Servo
+
+↓
+
+Launch Missile
+
+↓
+
+Send Reload Signal
+
+↓
+
+Resume Scanning
+
+↓
+
+End Loop
+
+---
+
+## 6.5 Bill of Materials
+
+## 6.5 Bill of Materials
+
+| Sl.No | Part Name / Drawing | Consumable Name         | Specification                | Qty |
+| 1     | -                   | Jumper Wire             | -                            | -   |
+| 2     | Base                | Laser Cut Acrylic       | 15 × 10 cm, Thickness 4 mm   | 1   |
+| 3     | Side Walls          | Laser Cut Acrylic       | 10 × 8 cm, Thickness 3 mm    | 2   |
+| 4     | Side Port           | Acrylic (Laser Cut)     | 10 × 8 cm, Thickness 3 mm    | 2   |
+| 5     | -                   | Screw                   | 3 mm                         | 1   |
+| 6     | Legs                | Acrylic (Laser Cutting) | 3 × 5 cm                     | 4   |
+| 7     | Cover               | Acrylic (Laser Cutting) | 5.2 × 6 cm, Thickness 3 mm   | 2   |
+| 8     | -                   | Nut                     | -                            | 8   |
+| 9     | -                   | Nut, Bolt, Washer       | -                            | 4   |
+| 10    | -                   | Screw Bolt              | 3 × 20 mm                    | 4   |
+| 11    | -                   | Screw Bolt              | 3 × 20 mm                    | 4   |
+| 12    | -                   | Screw Bolt              | 6 mm × 23 mm                 | 2   |
+| 13    | -                   | Screw Bolt              | 3 × 10 mm                    | 4   |
+| 14    | -                   | Screw Bolt              | 3 × 20 mm                    | 2   |
+| 15    | -                   | Screw Bolt              | 3 × 30 mm                    | 1   |
+| 16    | -                   | Fevibond                | -                            | 1   |
+| 17    | -                   | Screw Bolt              | 3 × 15 mm                    | 4   |
+| 18    | -                   | Screw Bolt              | 3 × 40 mm                    | 1   |
+| 19    | -                   | Screw Bolt              | 3 × 35 mm                    | 2   |
+| 20    | Launcher Barrel     | Nylon Rod               | Diameter 12 mm, Length 70 mm | 4   |
+| 21    | -                   | Nut & Screw Bolt        | 3 mm × 30 mm                 | 5   |
+| 22    | -                   | Zip Bag                 | 4 × 5                        | 5   |
+| 23    | -                   | Aluminium Hollow Pipe   | 15 mm × 60 cm                | 1   |
+| 24    | -                   | Nylon Sleeve Pipe       | 10 mm                        | 1   |
+| 25    | -                   | Shrink Tube             | -                            | 5   |
+| 26    | -                   | V Clamp                 | 1 inch                       | 1   |
+| 27    | Base                | Laser Cut Acrylic       | 4 mm                         | 1   |
+| 28    | -                   | Rubber Belt             | Length 25 cm                 | 1   |
+| 29    | -                   | Screw Nut               | 20 × 30 mm                   | 5   |
+
