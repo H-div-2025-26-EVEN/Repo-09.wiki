@@ -16,18 +16,44 @@ Miscellaneous Components | 90
 
 ## Embodied Energy Calculations
 
-| Consumables           | Quantity | Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material     |
-| PLA Turret Base       | 1        | 0.20        | 54                           | 10.80                      | 20%                                     | Recycled PLA           |
-| PLA Missile Holder    | 1        | 0.10        | 54                           | 5.40                       | 20%                                     | Recycled PLA           |
-| PLA Sensor Mount      | 1        | 0.05        | 54                           | 2.70                       | 20%                                     | Recycled PLA           |
-| Acrylic Parts         | 1        | 0.40        | 35                           | 14.00                      | 30%                                     | Recycled Plastic Sheet |
-| Aluminium Hollow Pipe | 1        | 0.10        | 155                          | 15.50                      | 10%                                     | Recycled Aluminium     |
-| Nylon Rod             | 4        | 0.08        | 90                           | 7.20                       | 25%                                     | Aluminium Rod          |
-| Nuts and Bolts        | 20       | 0.15        | 25                           | 3.75                       | 10%                                     | Stainless Steel        |
-| Wiring Components     | Multiple | 0.10        | 70                           | 7.00                       | 5%                                      | Optimized Wiring       |
+| Consumables        | Quantity | Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material     |
+| ------------------ | -------- | ----------- | ---------------------------- | -------------------------- | --------------------------------------- | ---------------------- |
+| PLA Turret Base    | 1        | 0.20        | 54                           | 10.80                      | 20%                                     | Recycled PLA           |
+| PLA Missile Holder | 1        | 0.10        | 54                           | 5.40                       | 20%                                     | Recycled PLA           |
+| PLA Sensor Mount   | 1        | 0.05        | 54                           | 2.70                       | 20%                                     | Recycled PLA           |
+| Acrylic Parts      | 1        | 0.40        | 35                           | 14.00                      | 30%                                     | Recycled Plastic Sheet |
+| Nylon Rod          | 4        | 0.08        | 90                           | 7.20                       | 25%                                     | Aluminium Rod          |
+| Nuts and Bolts     | 20       | 0.15        | 25                           | 3.75                       | 10%                                     | Stainless Steel        |
+| Wiring Components  | Multiple | 0.10        | 70                           | 7.00                       | 5%                                      | Optimized Wiring       |
 
-| **Total** | | **1.18 kg** | | **66.35 MJ** | **Approx. 20%** | |
+| **Total** | | **1.08 kg** | | **50.85 MJ** | **Approx. 19%** | |
+
+### Justification for Materials Used
+
+**PLA (3D Printed Components)**
+
+* Lightweight and easy to manufacture.
+* Suitable for rapid prototyping.
+* Produces less material waste.
+* Derived from renewable resources.
+
+**Acrylic Parts**
+
+* Lightweight and durable.
+* Easy to fabricate and assemble.
+* Provides sufficient structural strength.
+
+**Nylon Rod**
+
+* Lightweight and wear-resistant.
+* Provides smooth mechanical support.
+* Easy to machine and assemble.
+
+**Nuts and Bolts**
+
+* Reusable and durable.
+* Provide secure assembly.
 
 ### Conclusion
 
-The total embodied energy of the materials used in the Autonomous Turret Pod is approximately **66.35 MJ**. By replacing conventional PLA and acrylic components with recycled alternatives, the embodied energy can be reduced by approximately **20%**, making the design more sustainable and environmentally friendly.
+The total embodied energy of the materials used in the Autonomous Turret Pod is approximately **50.85 MJ**. By replacing PLA and acrylic components with recycled alternatives, the embodied energy can be reduced by approximately **19%**, improving the sustainability of the design.
