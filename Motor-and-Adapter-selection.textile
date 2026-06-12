@@ -17,7 +17,6 @@ Miscellaneous Components | 90
 ## Embodied Energy Calculations
 
 | Consumables        | Quantity | Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material     |
-| ------------------ | -------- | ----------- | ---------------------------- | -------------------------- | --------------------------------------- | ---------------------- |
 | PLA Turret Base    | 1        | 0.20        | 54                           | 10.80                      | 20%                                     | Recycled PLA           |
 | PLA Missile Holder | 1        | 0.10        | 54                           | 5.40                       | 20%                                     | Recycled PLA           |
 | PLA Sensor Mount   | 1        | 0.05        | 54                           | 2.70                       | 20%                                     | Recycled PLA           |
