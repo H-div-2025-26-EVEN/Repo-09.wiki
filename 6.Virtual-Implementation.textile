@@ -4,28 +4,41 @@
 
 ### Turret Base
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3095b258-d8dc-4b64-a0d8-ef4e157ea108" />
+
 
 ### Missile Holder
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/ddfa3731-928f-4295-83db-b9ad0e6c8c07" />
 
 
 ### Ultrasonic Sensor Mount
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3a75da27-302e-44cb-9916-41d50e7244e1" />
+
 
 ### Launcher Support Plate
-https://drive.google.com/file/d/14_79nB9HG9j78AbVPuZE5p50GocPbxm0/view?usp=drive_link
 
-### Left Side Support
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a8114d15-accd-4478-b07a-09b0fbefa4c5" />
 
+
+### Left  Support
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/d3db3a9a-34a7-4537-84b9-b317647229c3" />
 
 
 ### Rotating Platform
 
-https://drive.google.com/file/d/1AShCk1xhfA13D75RvmZvM4hAg24ntmsA/view?usp=drive_link
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3a75da27-302e-44cb-9916-41d50e7244e1" />
+
 
 ### Pully
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7d146f1b-3265-4bc6-8d3e-7f5420993808" />
 
+### Legs
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/83290559-c8ea-4a21-8e50-52a6500149f3" />
 
 ---
 
@@ -33,25 +46,41 @@ https://drive.google.com/file/d/1AShCk1xhfA13D75RvmZvM4hAg24ntmsA/view?usp=drive
 
 ### 6.2.1 3D Parts
 
-#### Turret Base
+### Turret Base
 
-#### Missile Holder
+<img width="1588" height="760" alt="image" src="https://github.com/user-attachments/assets/2260dcb0-7937-494f-a056-36a640230dcf" />
 
-#### Ultrasonic Sensor Mount
 
-#### Main Servo Mount
+### Missile Holder
 
-#### Firing Servo Mount
+<img width="1547" height="897" alt="image" src="https://github.com/user-attachments/assets/223bdfb7-f862-4d02-8ef9-8b16e36c0dc0" />
 
-#### Motor Mount
 
-#### Launcher Support Structure
+### Ultrasonic Sensor Mount
 
-#### ESP32 Holder
 
-#### Rotating Platform
 
-#### Side Supports
+### Launcher Support Plate
+
+<img width="1600" height="750" alt="image" src="https://github.com/user-attachments/assets/de7eb54b-8d4e-45d5-9ddc-4594676cd0c0" />
+
+
+### Left  Support
+
+<img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/0cd0b106-89ea-4cc6-9193-7f3422eba7cf" />
+
+
+### Rotating Platform
+
+
+
+### Pully
+
+<img width="1582" height="869" alt="image" src="https://github.com/user-attachments/assets/afd9813e-4495-45d7-a8a7-e868d2927f60" />
+
+### Legs
+<img width="1600" height="727" alt="image" src="https://github.com/user-attachments/assets/c8e3b471-0574-402f-b7b4-1e4d0ea6017c" />
+
 
 ---
 
@@ -70,6 +99,8 @@ https://drive.google.com/file/d/1AShCk1xhfA13D75RvmZvM4hAg24ntmsA/view?usp=drive
 ---
 
 ## 6.3 Circuit Diagram
+
+<img width="1600" height="727" alt="image" src="https://github.com/user-attachments/assets/2fb27c06-4603-4712-ab6b-eff09f18efa8" />
 
 ### Components Used
 
