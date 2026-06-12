@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>7. Motor and Adapter Calculations</h1><h2>7.1 Main Servo Motor Calculations</h2><h3>Turret Rotation Mechanism</h3><p>Estimated Mass of Rotating Assembly:</p>
 Component | Mass (g)
--- | --
 HC-SR04 Ultrasonic Sensor | 10
 Missile Holder | 100
 3D Printed Turret Base | 200
@@ -12,3 +11,23 @@ Miscellaneous Components | 90
 <h3>Total Mass</h3><p>Total Mass = 450 g = 0.45 kg</p><h3>Force Due to Gravity</h3><p>F = m × g</p><p>F = 0.45 × 9.81</p><p>F = 4.41 N</p><h3>Torque Required</h3><p>Assuming distance from rotation axis = 5 cm = 0.05 m</p><p>Torque = Force × Distance</p><p>Torque = 4.41 × 0.05</p><p>Torque = 0.2205 N-m</p><p>Applying Factor of Safety = 1.5</p><p>Required Torque = 0.2205 × 1.5</p><p>Required Torque = 0.33 N-m</p><h3>Motor Selection</h3><p>MG996R Servo Motor</p><p>Rated Torque ≈ 1.08 N-m (11 kg-cm)</p><p>Since:</p><p>1.08 N-m &gt; 0.33 N-m</p><p>Therefore, the MG996R servo motor is suitable for turret rotation.</p><hr><h2>7.2 Firing Servo Motor Calculations</h2><p>Estimated Missile Mass = 50 g</p><p>Force:</p><p>F = 0.05 × 9.81</p><p>F = 0.49 N</p><p>Assuming servo arm length = 3 cm = 0.03 m</p><p>Torque = 0.49 × 0.03</p><p>Torque = 0.0147 N-m</p><p>Applying Factor of Safety = 2</p><p>Required Torque = 0.029 N-m</p><h3>Motor Selection</h3><p>SG90 / Micro Servo</p><p>Rated Torque ≈ 0.18 N-m</p><p>Since:</p><p>0.18 N-m &gt; 0.029 N-m</p><p>Therefore, the firing servo motor is suitable.</p><hr><h2>7.3 Launcher Motor Calculations</h2><p>Number of Motors = 2</p><p>Motor Speed = 1000 RPM</p><p>Purpose:</p><p>The dual DC motors rotate the launcher wheels and generate sufficient velocity for missile launching.</p><p>The motors are powered directly using an external adapter because the current requirement is higher than what the ESP32 can safely provide.</p><h3>Motor Selection</h3><p>1000 RPM DC Motors</p><p>Advantages:</p><ul><li><p>High rotational speed</p></li><li><p>Continuous operation</p></li><li><p>Suitable for launcher mechanism</p></li><li><p>Simple power connection</p></li></ul><hr><h2>7.4 Adapter Calculations</h2><h3>Servo Requirements</h3><p>MG996R Servo Current ≈ 1 A</p><p>Firing Servo Current ≈ 0.5 A</p><p>Total Servo Current:</p><p>1 + 0.5 = 1.5 A</p><h3>Sensor and Controller Current</h3><p>ESP32 ≈ 0.25 A</p><p>HC-SR04 ≈ 0.02 A</p><p>Total:</p><p>0.27 A</p><h3>Total Current Requirement</h3><p>1.5 + 0.27</p><p>= 1.77 A</p><p>Applying Safety Margin:</p><p>Required Current ≈ 2 A</p><h3>Adapter Selection</h3><p>Adapter Voltage = 5 V</p><p>Adapter Current = 2 A</p><p>Power:</p><p>P = V × I</p><p>P = 5 × 2</p><p>P = 10 W</p><p>Therefore, a <strong>5V, 2A Adapter</strong> is suitable for operating the turret control system.</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+
+
+## Embodied Energy Calculations
+
+| Consumables           | Quantity | Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material     |
+| PLA Turret Base       | 1        | 0.20        | 54                           | 10.80                      | 20%                                     | Recycled PLA           |
+| PLA Missile Holder    | 1        | 0.10        | 54                           | 5.40                       | 20%                                     | Recycled PLA           |
+| PLA Sensor Mount      | 1        | 0.05        | 54                           | 2.70                       | 20%                                     | Recycled PLA           |
+| Acrylic Parts         | 1        | 0.40        | 35                           | 14.00                      | 30%                                     | Recycled Plastic Sheet |
+| Aluminium Hollow Pipe | 1        | 0.10        | 155                          | 15.50                      | 10%                                     | Recycled Aluminium     |
+| Nylon Rod             | 4        | 0.08        | 90                           | 7.20                       | 25%                                     | Aluminium Rod          |
+| Nuts and Bolts        | 20       | 0.15        | 25                           | 3.75                       | 10%                                     | Stainless Steel        |
+| Wiring Components     | Multiple | 0.10        | 70                           | 7.00                       | 5%                                      | Optimized Wiring       |
+
+| **Total** | | **1.18 kg** | | **66.35 MJ** | **Approx. 20%** | |
+
+### Conclusion
+
+The total embodied energy of the materials used in the Autonomous Turret Pod is approximately **66.35 MJ**. By replacing conventional PLA and acrylic components with recycled alternatives, the embodied energy can be reduced by approximately **20%**, making the design more sustainable and environmentally friendly.
